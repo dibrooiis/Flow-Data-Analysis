@@ -15,13 +15,6 @@ The workflow ensures data preprocessing, feature selection, outlier removal, and
 
 --
 
-## Requirements
-
-Install dependencies via pip:
-```bash
-pip install numpy pandas scikit-learn matplotlib seaborn joblib
-```
-
 
 
 ## References
