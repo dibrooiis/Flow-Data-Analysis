@@ -2,20 +2,6 @@
 
 This project classifies flow types—**Debris**, **Hyperconnected**, and **Stream**—using dimensionless features and employs both supervised and unsupervised learning approaches. Dimensionality reduction and clustering techniques are explored to gain insights into the data structure and separability.
 
-## Table of Contents
-
-- [Project Overview](#project-overview)
-- [Data Preprocessing](#data-preprocessing)
-- [Supervised Learning: Random Forest Classifier](#supervised-learning-random-forest-classifier)
-- [Unsupervised Learning: K-Means and PCA](#unsupervised-learning-k-means-and-pca)
-- [Anomaly Detection: One-Class SVM](#anomaly-detection-one-class-svm)
-- [Advanced Clustering: Support Vector Clustering](#advanced-clustering-support-vector-clustering)
-- [Results & Visualization](#results--visualization)
-- [Requirements](#requirements)
-- [Usage](#usage)
-- [References](#references)
-
----
 
 ## Project Overview
 
